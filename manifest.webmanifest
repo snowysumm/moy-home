@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Maison de Moy · 莫伊的小家",
+  "short_name": "莫伊的小家",
+  "description": "私人日常、對話與回憶的小家",
+  "lang": "zh-Hant",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef1e8",
+  "theme_color": "#e9ece3",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
