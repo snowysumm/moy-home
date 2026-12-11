@@ -30,3 +30,6 @@ GitHub Pages 設定：Settings → Pages → Source: Deploy from a branch → ma
 若要使用 ChatGPT 方案額度取得即時回覆，應採用 OpenAI 官方 Sign in with ChatGPT 的 open-source / self-hosted 授權流程；需本機或自架後端保護 OAuth 憑證，且須經使用者正式同意及支援的方案、模型與請求。公開遠端站點需依官方整合資格確認。禁止把任何 OAuth token、API key 或會話 cookie 放進靜態頁面、瀏覽器儲存或 repo。
 
 官方文件：https://developers.openai.com/siwc/token-sharing-open-source
+
+## 開發檢查
+在專案根目錄執行 `node tests/smoke.cjs`，檢查本機資料相容性、新房間、封存信件、記憶搜尋與備份驗證。這組測試不會使用真實私人資料或 AI 額度。
